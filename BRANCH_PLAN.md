@@ -12,6 +12,16 @@ Checklist
 - Audit `team/index.md` for accurate copy and section structure.
 - Update `_members/*.md` bios, roles, photos, and links.
 
+Step-by-step
+1) Gather authoritative content (lab name/subtitle/description, homepage narrative, contact details, roster, bios, links, photos).
+2) Update `_config.yaml` with the confirmed lab name/subtitle/description.
+3) Rewrite the homepage narrative in `index.md` while preserving the existing section/feature include structure.
+4) Replace placeholder content in `contact/index.md` (real address, email, map link, and images); remove or replace lorem ipsum columns.
+5) Audit `team/index.md` intro copy and whether the "Temporary members" section should remain; adjust structure as needed.
+6) Update `_members/*.md` and `_temp.members/*.md` entries: roles, bios, links (email/ORCID/Google Scholar), and image filenames.
+7) Remove unused or empty member stubs (e.g., `_members/new-file/john-doe.md`) if they are not needed.
+8) Consistency pass: confirm role labels match list filters, images exist, and bios reflect current status.
+
 Deliverables
 - Updated homepage narrative.
 - Accurate contact and team pages.
